@@ -1,0 +1,120 @@
+/* 🌟 Skills Section - More Space & Bigger Page */
+.skills-section {
+    text-align: center;
+    padding: 80px 0;
+    background-image:radial-gradient(circle at top left,#0e1727, #233952, transparent);;
+    color: white;
+    min-height: 100vh;
+  }
+  
+  /* 📌 Section Title */
+  .skills-heading {
+    font-size: 40px;
+    margin-bottom: 40px;
+  }
+  
+  /* 🔹 Skill Categories */
+  .skill-category {
+    margin-bottom: 50px;
+  }
+  
+  .category-heading {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #ffcc00;
+  }
+  
+
+  .skills-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 30px;
+    justify-items: center;
+    max-width: 1000px;
+    margin: auto;
+  }
+  
+  /* Skill Block*/
+  .skill-block {
+    width: 110px;
+    height: 110px;
+    background: rgba(255, 255, 255, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 16px;
+    font-size: 35px;
+    transition: transform 0.3s ease-in-out, background 0.3s;
+    cursor: pointer;
+  }
+  
+
+  .skill-block:hover {
+    transform: scale(1.2);
+    background: rgba(255, 255, 255, 0.2);
+  }
+  
+  /* Icon Styling */
+  .skill-icon {
+    font-size: 50px;
+    transition: font-size 0.3s ease-in-out;
+  }
+  
+  .skill-block:hover .skill-icon {
+    font-size: 30px;
+    font-weight: bold;
+  }
+  
+  /* Skill Name */
+  .skill-name {
+    font-size: 16px;
+    margin-top: 10px;
+    font-weight: bold;
+  }
+  
+  /* Responsive Adjustments */
+  @media (max-width: 768px) {
+    .skills-container {
+      grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+      gap: 20px;
+    }
+  
+    .skill-block {
+      width: 100px;
+      height: 100px;
+      font-size: 28px;
+    }
+  
+    .skill-icon {
+      font-size: 40px;
+    }
+  
+    .skill-block:hover .skill-icon {
+      font-size: 24px;
+    }
+  
+    .skill-name {
+      font-size: 14px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .skills-container {
+      grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+    }
+  
+    .skill-block {
+      width: 90px;
+      height: 90px;
+    }
+  
+    .skill-icon {
+      font-size: 35px;
+    }
+  
+    .skill-name {
+      font-size: 12px;
+    }
+  }
+  

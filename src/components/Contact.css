@@ -1,0 +1,192 @@
+/* 🌟 Contact Section */
+.contact-section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at top left,#0e1727, #233952, transparent);
+    padding: 80px 20px;
+    text-align: center;
+}
+
+/* ✨ Contact Heading */
+.contact-heading {
+    font-size: 36px;
+    color: #ffffff;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    animation: fadeInDown 1s ease-in-out;
+}
+
+/* 📜 Contact Form Container */
+.contact-container {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 50px;
+    border-radius: 12px;
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.3);
+    max-width: 550px;
+    width: 100%;
+    animation: fadeInUp 1s ease-in-out;
+}
+
+/* 📌 Contact Form */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+    outline: none;
+    transition: all 0.3s ease-in-out;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(1.02);
+}
+
+.contact-form textarea {
+    resize: none;
+    height: 120px;
+}
+
+.contact-form input:hover{
+    border: 3px solid orange;
+}
+
+.contact-form textarea:hover{
+    border: 3px solid orange;
+}   
+
+/* 🚀 Submit Button */
+.submit-btn {
+    background: #ff7f50;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.submit-btn:hover {
+    background: #ff6347;
+    transform: scale(1.05);
+}
+
+/* ☎️ Contact Info */
+.contact-info {
+    margin-top: 20px;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.contact-info p {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+}
+
+.contact-icon {
+    font-size: 24px;
+    color: #ff7f50;
+}
+
+/* 🔗 Social Media Icons */
+.social-icons {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+}
+
+.social-icons .icon {
+    font-size: 32px;
+    color: #ffffff;
+    transition: all 0.3s ease-in-out;
+    text-decoration: none;
+}
+
+.social-icons .icon:hover {
+    transform: scale(1.2);
+    color: #ff7f50;
+}
+
+/* 🟠 LeetCode Icon */
+.leetcode-icon {
+    color: #f89f1b;
+}
+
+.leetcode-icon:hover {
+    color: #ffb732;
+    transform: scale(1.2);
+}
+
+
+/* 📱 Responsive Design */
+@media (max-width: 600px) {
+    .contact-container {
+        padding: 30px;
+    }
+
+    .contact-heading {
+        font-size: 28px;
+    }
+
+    .contact-info p {
+        font-size: 16px;
+    }
+
+    .contact-icon {
+        font-size: 20px;
+    }
+
+    .social-icons .icon {
+        font-size: 26px;
+    }
+}
+
+/* 🎬 Animations */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

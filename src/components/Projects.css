@@ -1,0 +1,111 @@
+.projects {
+    padding: 50px;
+    text-align: center;
+    background-image: radial-gradient(circle at top left,#0e1727, #233952, transparent);
+}
+
+.project-category {
+    margin-bottom: 40px;
+    font-size: 24px;
+    font-weight: bold;
+    color:#ffcc00
+}
+
+.project-category:hover{
+    color: rgb(80, 150, 150);
+}
+
+.project-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.project-card {
+    background: rgba(255, 255, 255, 0.1);
+    color: black;
+    padding: 20px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    will-change: transform;
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.project-card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0px 12px 20px rgba(255, 255, 255, 0.1);
+}
+
+
+
+@keyframes fadeSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.project-card {
+    animation: fadeSlideIn 0.5s ease-in-out;
+}
+
+
+.projects h2 {
+  font-size: 32px;
+  font-weight: bold;
+  color: #ffffff; 
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3); 
+  margin-bottom: 20px;
+}
+
+.project-card h3 {
+  font-size: 22px;
+  color: #e0e0e0; 
+  font-weight: bold;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3); 
+}
+
+.project-card h4 {
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 10px;
+  transition: color 0.3s ease-in-out;
+}
+
+.project-card:hover h4 {
+  color: rgb(28, 230, 112); 
+}
+
+.project-card p {
+  font-size: 16px;
+  color: #b0b0b0; 
+  line-height: 1.5;
+}
+
+
+/* Mobile */
+@media (max-width: 768px) {
+    .projects {
+        padding: 30px;
+    }
+
+    .project-list {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .project-card {
+        width: 90%;
+        transition: transform 0.3s ease-in-out 0.1s, box-shadow 0.3s ease-in-out 0.1s;
+    }
+}
